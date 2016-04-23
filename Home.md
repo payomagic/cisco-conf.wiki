@@ -1,4 +1,4 @@
-# Welcome to the Payozon Netmag's [[Github|github]]!
+# Payozon Netmag's [[cisco-conf|code]]!
 
 **************Theory of Routing + Configurations************** 
 - OSPF, EiGRP, BGP, Frame Relay, SD-WAN etc
@@ -28,5 +28,3 @@
 - PTT abbr. - from world of IT & Telco abbreviations used more or less
 
 
-
-[github]
